@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm a flutter developer, still in learning mode.<br>Also, I am very interested in Blockchain Technologies.<br><br>Ask me about:<br>How can Blockchain help humans settle on other inter-galactic <br>planets and escape Earth's fate?
+I'm a developer, still in learning mode.<br> I have done flutter dev, UIKit and SwiftUI dev, and other numerous techs (somewhat). Also, I am very interested in Blockchain Technologies.<br><br>Ask me about:<br>How can Blockchain help humans settle on other inter-galactic <br>planets and escape Earth's fate?
 
 
 ## 🌐 Socials:
